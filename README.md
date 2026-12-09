@@ -60,7 +60,3 @@ MPLCONFIGDIR=/tmp/rai-mpl .venv/bin/python test_scattered.py
 ├── .gitignore                 # Excludes local data and generated outputs
 └── results*/                  # Local generated experiment outputs (ignored by Git)
 ```
-
-## Method note
-
-The current `balanced` condition reweights successful grasp-side examples. It is a data-reweighting baseline; it does not implement the proposed rarity-reward training objective. The current method proposes one of four grasp sides, while motion planning and continuous execution are handled by KinDER skills. Results are a proof of concept, not evidence of statistical superiority or an end-to-end diffusion controller.
