@@ -1,0 +1,46 @@
+# Python environments and generated interpreter files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local environment and editor state
+.DS_Store
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# Experiment outputs, cached datasets, checkpoints, and logs
+/results/
+/results_*/
+/reslog/
+/plots/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Generated videos and archives
+*.mp4
+*.mov
+ReintegratingAI_AAAI_Overleaf*.zip
+
+# Paper and Overleaf materials
+/paper*/
+*.tex
+*.bib
+*.bst
+*.sty
+*.pdf
+*.bbl
+*.blg
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
