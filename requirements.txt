@@ -2,5 +2,7 @@ kindergarden==0.2.5
 torch==2.15.0
 matplotlib==3.11.2
 numpy==1.26.4
+shapely>=2.0
+pygame>=2.5
 # Official KinDER parameterized motion skills used by the v2 hybrid experiment.
 kinder_models @ git+https://github.com/Princeton-Robot-Planning-and-Learning/kinder-baselines.git@0c13d8bb70d7edbb605db166dbfc82d1c2a432fd#subdirectory=kinder-models

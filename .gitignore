@@ -44,3 +44,9 @@ ReintegratingAI_AAAI_Overleaf*.zip
 *.synctex.gz
 *.out
 *.toc
+
+.venv-pusht/
+
+# Local datasets and pretrained weights
+/data/
+!data/.gitkeep
